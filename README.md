@@ -17,7 +17,7 @@ A full-stack online coding platform that allows users to write, run, and test co
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** React
 - **Backend:** Node.js, Express
 - **Realtime (optional):** Socket.IO
 - **Code Execution API:** Judge0
